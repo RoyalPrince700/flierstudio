@@ -27,6 +27,10 @@ export const fsTokens = {
     stone: '#8F8A7E', // muted text
     mist: '#E4DED2', // hairlines on paper
     white: '#FFFFFF',
+    // Independence campaign. Flag green, used as a one-color lockup
+    // (tile, corner, and wordmark) on light grounds. White stays the ground,
+    // the way the flag’s center stripe is white, so the liftoff still reads.
+    nigeria: '#0C7A43',
     // Semantic (UI)
     success: '#1E9E6A',
     warning: '#D98E04',

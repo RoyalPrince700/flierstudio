@@ -270,6 +270,24 @@ export function DlAppIconInk() {
   )
 }
 
+/** Nigeria — one-color flag green on white. */
+export function DlMarkNigeria() {
+  return (
+    <LogoDownloadBoard bg={C.white}>
+      <LiftoffMark size={420} base={C.nigeria} corner={C.nigeria} />
+    </LogoDownloadBoard>
+  )
+}
+
+/** Nigeria horizontal lockup — flag green on white. */
+export function DlHorizontalNigeria() {
+  return (
+    <LogoDownloadBoard bg={C.white}>
+      <LogoHorizontal height={148} base={C.nigeria} corner={C.nigeria} text={C.nigeria} />
+    </LogoDownloadBoard>
+  )
+}
+
 /** App icon on Paper — ink tile, signal corner. */
 export function DlAppIconPaper() {
   return (
@@ -341,6 +359,18 @@ export const LOGO_DOWNLOAD_BOARDS = [
     name: 'Mark · White on Ink',
     Component: DlMarkWhiteOnInk,
     description: 'One-color white mark on Ink',
+  },
+  {
+    id: 'logo-mark-nigeria',
+    name: 'Mark · Nigeria',
+    Component: DlMarkNigeria,
+    description: 'One-color flag green mark for Independence',
+  },
+  {
+    id: 'logo-horizontal-nigeria',
+    name: 'Horizontal · Nigeria',
+    Component: DlHorizontalNigeria,
+    description: 'Flag-green horizontal lockup for Independence',
   },
   // Horizontal
   {

@@ -73,6 +73,7 @@ const PRINCIPLES_BY_PROJECT = {
   'skyline-trio': 'src/fliers/skyline-trio/PRINCIPLES.md',
   'pill-arc-gallery': 'src/fliers/pill-arc-gallery/PRINCIPLES.md',
   'offer-quintet': 'src/fliers/offer-quintet/PRINCIPLES.md',
+  'seven-hills': 'src/fliers/seven-hills/PRINCIPLES.md',
 }
 
 function sizeLabel(width, height) {

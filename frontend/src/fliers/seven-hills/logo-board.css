@@ -1,0 +1,58 @@
+.sh-logo,
+.sh-logo * {
+  box-sizing: border-box;
+}
+
+.sh-logo {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #f4e6c8;
+  color: #1a120b;
+  margin: 0;
+}
+
+.sh-logo--dark {
+  background: #14352c;
+  color: #f4e6c8;
+}
+
+.sh-logo h1,
+.sh-logo p {
+  margin: 0;
+}
+
+.sh-logo__name {
+  font-family: var(--sh-display);
+  font-size: 132px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 0.86;
+  margin-top: 28px;
+}
+
+.sh-logo__place {
+  font-family: var(--sh-body);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  line-height: 1;
+  margin-top: 12px;
+}
+
+.sh-logo__tag {
+  font-family: var(--sh-body);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  color: #c4512c;
+  margin-top: 18px;
+}
+
+.sh-logo--dark .sh-logo__tag {
+  color: #f5c400;
+}

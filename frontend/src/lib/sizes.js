@@ -116,6 +116,22 @@ export const FLIER_SIZES = {
     height: 1500,
     platform: 'print',
   },
+
+  // Book covers
+  'book-cover-kindle': {
+    id: 'book-cover-kindle',
+    label: 'Kindle / eBook Cover',
+    width: 1600,
+    height: 2560,
+    platform: 'print',
+  },
+  'book-cover-trade-6x9': {
+    id: 'book-cover-trade-6x9',
+    label: 'Trade Paperback 6×9 in (300 DPI)',
+    width: 1800,
+    height: 2700,
+    platform: 'print',
+  },
 }
 
 /** Neutral fallback when the brief does not name a size — square Instagram post. */

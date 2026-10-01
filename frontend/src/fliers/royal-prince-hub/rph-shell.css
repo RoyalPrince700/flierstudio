@@ -1,0 +1,170 @@
+/* ============================================================
+   Royal Prince Hub identity boards — shared shell
+   Native size 1080×1350. One header/footer rhythm across all 18.
+   ============================================================ */
+
+.rphb {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--rph-bg);
+  color: var(--rph-ink);
+  font-family: var(--rph-body);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.rphb__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 84px 0;
+  flex: none;
+}
+
+.rphb__head-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rphb__head-name {
+  font-family: var(--rph-body);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.rphb__head-meta {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 22px;
+  font-size: 15px;
+}
+
+.rphb__head-chapter {
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 12.5px;
+  color: var(--rph-accent);
+}
+
+.rphb--crest .rphb__head-chapter {
+  color: var(--rph-ink);
+}
+
+.rphb__head-index {
+  font-family: var(--rph-display);
+  font-weight: 500;
+  font-variation-settings: 'opsz' 18;
+  color: var(--rph-muted);
+}
+
+.rphb__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 84px;
+  min-height: 0;
+  position: relative;
+}
+
+.rphb__foot {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 84px;
+  padding: 26px 0 40px;
+  border-top: 1.5px solid var(--rph-line);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--rph-muted);
+  letter-spacing: 0.02em;
+}
+
+.rphb__foot-url {
+  font-family: var(--rph-display);
+  font-weight: 600;
+  font-variation-settings: 'opsz' 18;
+  color: var(--rph-ink);
+}
+
+.rphb-eyebrow {
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rph-accent);
+  margin: 0 0 18px;
+}
+
+.rphb--crest .rphb-eyebrow {
+  color: var(--rph-ink);
+}
+
+.rphb-display {
+  font-family: var(--rph-display);
+  font-weight: 600;
+  font-variation-settings: 'opsz' 72, 'SOFT' 50;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+  margin: 0;
+}
+
+.rphb-copy {
+  font-size: 21px;
+  line-height: 1.55;
+  font-weight: 500;
+  margin: 0;
+  color: var(--rph-ink);
+}
+
+.rphb-copy--muted {
+  color: var(--rph-muted);
+}
+
+.rphb-folio {
+  position: relative;
+  background: var(--rph-card);
+  border-radius: 18px;
+}
+
+.rphb-folio::before {
+  content: '';
+  position: absolute;
+  top: 18%;
+  bottom: 18%;
+  left: 50%;
+  width: 1.5px;
+  background: var(--rph-accent);
+  opacity: 0.35;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.rphb-rule {
+  border: none;
+  border-top: 1.5px solid var(--rph-line);
+  margin: 0;
+}
+
+.rphb-label {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rph-muted);
+}
+
+.rphb-spine {
+  background-image: repeating-linear-gradient(
+    90deg,
+    currentColor 0,
+    currentColor 1.5px,
+    transparent 1.5px,
+    transparent 12px
+  );
+  opacity: 0.12;
+}

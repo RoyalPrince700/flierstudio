@@ -17,6 +17,13 @@ export const MARK_CORNER_PATH = 'M59 6 L72 6 Q90 6 90 24 L90 37 Z'
 
 const C = fsTokens.colors
 
+/** Nigeria / Independence. One-color flag green on light grounds. */
+export const NIGERIA_LOCKUP = {
+  base: C.nigeria,
+  corner: C.nigeria,
+  text: C.nigeria,
+}
+
 export function LiftoffMark({
   size = 64,
   base = C.ink,

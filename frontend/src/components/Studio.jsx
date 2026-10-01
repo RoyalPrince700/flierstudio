@@ -1304,11 +1304,7 @@ export default function Studio({
     onThemeChange?.(theme === 'dark' ? 'light' : 'dark')
   }
 
-  function toggleTemplates() {
-    if (templatesOpen) {
-      navigate('/studio')
-      return
-    }
+  function openTemplates() {
     navigate('/studio/templates')
   }
 
@@ -1940,7 +1936,7 @@ export default function Studio({
           <button
             type="button"
             className={`studio-topbar__chip${templatesOpen ? ' is-active' : ''}`}
-            onClick={toggleTemplates}
+            onClick={openTemplates}
             title="Browse design templates"
             data-tour="templates"
           >
@@ -2159,7 +2155,7 @@ export default function Studio({
           onAction={handleAction}
           onExport={handleExport}
           onToggleTheme={toggleTheme}
-          onOpenTemplates={toggleTemplates}
+          onOpenTemplates={openTemplates}
           templatesActive={templatesOpen}
           showLabels={showLabels}
           onToggleLabels={() => setShowLabels((v) => !v)}

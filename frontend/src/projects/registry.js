@@ -1,3 +1,5 @@
+import buildWithAi from './build-with-ai/project'
+import nigeriaIndependence from './nigeria-independence/project'
 import emergence from './emergence/project'
 import femtech from './femtech/project'
 import flierStudio from './flier-studio/project'
@@ -7,6 +9,8 @@ import orbitGadgets from './orbit-gadgets/project'
 import oxygenfm from './oxygenfm/project'
 import pillArcGallery from './pill-arc-gallery/project'
 import royalPrince from './royal-prince/project'
+import royalPrinceHub from './royal-prince-hub/project'
+import sevenHills from './seven-hills/project'
 import skylineTrio from './skyline-trio/project'
 import smipay from './smipay/project'
 import starter from './starter/project'
@@ -20,8 +24,12 @@ import starter from './starter/project'
  * - flier-studio-editorial → Landscape / Editorial (1600×1200)
  */
 export const PROJECTS = [
+  nigeriaIndependence,
+  sevenHills,
   flierStudio,
   flierStudioEditorial,
+  buildWithAi,
+  royalPrinceHub,
   emergence,
   skylineTrio,
   pillArcGallery,
