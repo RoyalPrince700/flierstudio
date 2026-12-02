@@ -1,0 +1,260 @@
+/* FinalYearNG launch set — cover 1500×500, posts 1080×1080 */
+
+.fyn-banner,
+.fyn-intro,
+.fyn-path {
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fyn-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse 560px 360px at 42% 50%, rgba(52, 211, 153, 0.16), transparent 70%),
+    #0a0a0a;
+  color: #fff;
+}
+
+.fyn-banner__lockup {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.fyn-banner__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.fyn-banner__support {
+  margin: 16px 0 0;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #d4d4d4;
+  white-space: nowrap;
+}
+
+.fyn-banner__url {
+  margin: 14px 0 0;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #34d399;
+}
+
+.fyn-intro,
+.fyn-path {
+  display: flex;
+  flex-direction: column;
+  padding: 76px 84px 68px;
+}
+
+.fyn-intro {
+  background:
+    radial-gradient(ellipse 720px 520px at 22% 46%, rgba(52, 211, 153, 0.16), transparent 68%),
+    #0a0a0a;
+  color: #fff;
+}
+
+.fyn-path {
+  background: #fafafa;
+  color: #0a0a0a;
+}
+
+.fyn-social__top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+}
+
+.fyn-social__eyebrow {
+  margin: 0;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #34d399;
+}
+
+.fyn-path .fyn-social__eyebrow {
+  color: #059669;
+}
+
+.fyn-intro__main {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px 0 36px;
+}
+
+.fyn-intro__line {
+  margin: 0;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 132px;
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  color: #fff;
+}
+
+.fyn-intro__line--accent {
+  color: #34d399;
+}
+
+.fyn-intro__support {
+  margin: 40px 0 0;
+  max-width: 760px;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #d4d4d4;
+}
+
+.fyn-social__foot {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.fyn-intro__sig {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fyn-intro__sig i {
+  display: block;
+  height: 8px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.fyn-intro__sig i.is-cap {
+  background: #34d399;
+}
+
+.fyn-social__url {
+  margin: 0;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: #34d399;
+}
+
+.fyn-social__url--ink {
+  color: #059669;
+}
+
+.fyn-path__hero {
+  flex: none;
+  margin-top: 52px;
+}
+
+.fyn-path__line {
+  margin: 0;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 84px;
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+}
+
+.fyn-path__line--accent {
+  color: #059669;
+}
+
+.fyn-path__support {
+  margin: 22px 0 0;
+  max-width: 720px;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #525252;
+}
+
+.fyn-path__list {
+  flex: none;
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fyn-path__list li {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: 78px;
+  border-top: 2px solid #e5e5e5;
+}
+
+.fyn-path__list li:last-child {
+  border-bottom: 2px solid #e5e5e5;
+}
+
+.fyn-path__list li.is-cap {
+  border-top-color: #059669;
+  border-bottom-color: #059669;
+}
+
+.fyn-path__num {
+  flex: none;
+  width: 56px;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #a3a3a3;
+}
+
+.fyn-path__name {
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  color: #0a0a0a;
+}
+
+.fyn-path__list li.is-cap .fyn-path__num,
+.fyn-path__list li.is-cap .fyn-path__name {
+  color: #059669;
+}
+
+.fyn-path__note {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #525252;
+}
+
+.fyn-path .fyn-social__foot {
+  margin-top: auto;
+  padding-top: 28px;
+}

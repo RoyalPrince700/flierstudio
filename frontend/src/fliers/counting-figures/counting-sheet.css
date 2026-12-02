@@ -1,0 +1,130 @@
+.counting-sheet {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  background: #f3ebdd;
+  color: #2c2416;
+  font-family: "Nunito", "Outfit", "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.counting-sheet * {
+  box-sizing: border-box;
+}
+
+.counting-sheet__header {
+  padding: 56px 64px 12px;
+}
+
+.counting-sheet__kicker {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e25c45;
+}
+
+.counting-sheet__title {
+  margin: 8px 0 0;
+  font-family: "Fraunces", "Nunito", serif;
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+.counting-sheet__sub {
+  margin: 14px 0 0;
+  max-width: 720px;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #5c5144;
+}
+
+.counting-sheet__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  padding: 36px 64px 28px;
+}
+
+.counting-sheet__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 12px 14px;
+  border-radius: 28px;
+  background: #fff9f0;
+  box-shadow: 0 10px 0 #e4d5bf;
+}
+
+.counting-sheet__art {
+  width: 168px;
+  height: 168px;
+}
+
+.counting-sheet__name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.counting-sheet__sample {
+  margin: 8px 48px 48px;
+  padding: 28px 32px 32px;
+  border-radius: 32px;
+  background: #fff9f0;
+  box-shadow: 0 12px 0 #e4d5bf;
+}
+
+.counting-sheet__sample-label {
+  margin: 0 0 18px;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e25c45;
+}
+
+.counting-sheet__sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 18px;
+}
+
+.counting-sheet__group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.counting-sheet__row {
+  display: flex;
+  align-items: flex-end;
+}
+
+.counting-sheet__mini {
+  width: 68px;
+  height: 68px;
+}
+
+.counting-sheet__count {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.counting-sheet__op,
+.counting-sheet__eq {
+  font-family: "Fraunces", "Nunito", serif;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: #e25c45;
+}

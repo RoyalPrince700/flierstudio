@@ -2,12 +2,15 @@ import buildWithAi from './build-with-ai/project'
 import nigeriaIndependence from './nigeria-independence/project'
 import emergence from './emergence/project'
 import femtech from './femtech/project'
+import finalyearng from './finalyearng/project'
 import flierStudio from './flier-studio/project'
 import flierStudioEditorial from './flier-studio-editorial/project'
 import offerQuintet from './offer-quintet/project'
 import orbitGadgets from './orbit-gadgets/project'
 import oxygenfm from './oxygenfm/project'
 import pillArcGallery from './pill-arc-gallery/project'
+import countingFigures from './counting-figures/project'
+import lumo from './lumo/project'
 import royalPrince from './royal-prince/project'
 import royalPrinceHub from './royal-prince-hub/project'
 import sevenHills from './seven-hills/project'
@@ -24,6 +27,7 @@ import starter from './starter/project'
  * - flier-studio-editorial → Landscape / Editorial (1600×1200)
  */
 export const PROJECTS = [
+  finalyearng,
   nigeriaIndependence,
   sevenHills,
   flierStudio,
@@ -39,6 +43,8 @@ export const PROJECTS = [
   orbitGadgets,
   oxygenfm,
   royalPrince,
+  countingFigures,
+  lumo,
   starter,
 ]
 
